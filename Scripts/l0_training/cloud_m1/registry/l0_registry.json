@@ -13,7 +13,7 @@
   },
   "3.1.0-auto": {
    "model": "/home/runner/work/dsh-motor-design/dsh-motor-design/Scripts/l0_training/cloud_m1/03_M1产物/l0_surrogate_family_v3.json",
-   "registered_at": "2026-11-01T18:27:36Z",
+   "registered_at": "2026-12-02T14:45:14Z",
    "metrics": "/home/runner/work/dsh-motor-design/dsh-motor-design/Scripts/l0_training/cloud_m1/03_M1产物/metrics_retrain.json",
    "gate": "/home/runner/work/dsh-motor-design/dsh-motor-design/Scripts/l0_training/cloud_m1/03_M1产物/gate_report.json",
    "notes": "GitHub Actions 定时/手动重训",
